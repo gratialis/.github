@@ -10,8 +10,9 @@ Le nom vient du latin *gratia* : la grâce, le don.
 
 | Application | À quoi elle sert | État |
 |---|---|---|
-| **Théophile** | Lire le Catéchisme de l'Église catholique, y chercher un passage et poser ses questions à un assistant | En préparation |
+| **Théophile** | Lire le Catéchisme de l'Église catholique, y chercher un passage et poser ses questions à un assistant | En bêta : [essayer Théophile](https://cec.paul-emile-robert.fr) |
 | **Calendrier liturgique** | Savoir quel jour l'Église célèbre, dans son diocèse ou son pays, avec le missel actuel ou celui de 1962 | En test privé |
+| **Heure Route** | Trouver la méditation juste pour la route de ce soir, en la cherchant avec ses propres mots | En bêta : [essayer Heure Route](https://heure-route.paul-emile-robert.fr) |
 
 ## Nos règles
 
